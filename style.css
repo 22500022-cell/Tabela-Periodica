@@ -1,0 +1,179 @@
+table
+{width: 100%;
+height: 100vh;
+box-sizing: border-box;
+}
+
+
+
+td
+{width: 5%;
+height: 8vh;
+padding: 10px;
+text-align: center;
+
+}
+
+
+.NaoMetais{
+    background-color: rgb(124, 173, 74);
+    border: 3px black solid;
+}
+
+.GasesNobres{
+    background-color: cornflowerblue;
+    border: 3px black solid;
+}
+
+.MetaisAlcalinos{
+    background-color:orange ;
+    border: 3px black solid;
+}
+
+.MetaisAlcalinosTerrosos{
+    background-color: darkgoldenrod;
+    border: 3px black solid;
+}
+
+.numero{
+    text-align: left;
+}
+
+.Semimetais{
+    background-color: rgb(40, 163, 194);
+    border: 3px black solid;
+}
+
+.Halogenios{
+    background-color: rgb(30, 233, 233);
+    border: 3px black solid;
+}
+
+.OutrosMetais{
+    background-color: rgba(31, 136, 136, 0.664);
+    border: 3px black solid;
+}
+.MetaisTransicao{
+    background-color: rgb(252, 153, 169);
+    border: 3px black solid;
+}
+
+table
+{width: 100%;
+height: 100vh;
+box-sizing: border-box;
+border-collapse: collapse;
+}
+.Bordado{border: 3px black;}
+
+
+td
+{width: 5%;
+height: 8vh;
+padding: 10px;
+text-align: center;
+
+}
+
+
+.NaoMetais{
+    background-color: rgb(124, 173, 74);
+    border: 3px black solid;
+}
+
+.GasesNobres{
+    background-color: cornflowerblue;
+    border: 3px black solid;
+}
+
+.MetaisAlcalinos{
+    background-color:orange ;
+    border: 3px black solid;
+}
+
+.MetaisAlcalinosTerrosos{
+    background-color: darkgoldenrod;
+    border: 3px black solid;
+}
+
+.numero{
+    text-align: left;
+}
+
+.Semimetais{
+    background-color: rgb(40, 163, 194);
+    border: 3px black solid;
+}
+
+.Halogenios{
+    background-color: rgb(30, 233, 233);
+    border: 3px black solid;
+}
+
+.OutrosMetais{
+    background-color: rgba(31, 136, 136, 0.664);
+    border: 3px black solid;
+}
+.MetaisTransicao{
+    background-color: rgb(252, 153, 169);
+    border: 3px black solid;
+}
+
+.lantanideos{
+    background-color: rgb(106, 199, 236);
+    border: 3px black solid;
+}
+.actinideos{
+    background-color: pink;
+    border: 3px black solid;
+}
+
+.refla{position: relative;
+font-size: 2vh;}
+
+.refla::after{content: "";
+position: absolute;
+width: 0;
+height: 240%;
+border-left: 2px black solid;
+left: 67%;
+top: 50%;}
+
+.refla::before{
+    content: "";
+    position: absolute;
+    width: 46%;
+    height: 0;
+    border-top: 2px solid black;
+    left: 67%;
+    top: 288%;
+}
+h2{
+    margin: 0;
+}
+
+.linha2{position: relative;
+    font-size: 2vh;
+    right: 13px;
+}
+
+.linha2::after{
+    content: "";
+position: absolute;
+width: 0;
+height: 240%;
+border-left: 2px black solid;
+left: 67%;
+top: 50%;
+
+}
+
+.linha2::before{
+    content: "";
+    position: absolute;
+    width: 46%;
+    height: 0;
+    border-top: 2px solid black;
+    left: 67%;
+    top: 290%;}
+
